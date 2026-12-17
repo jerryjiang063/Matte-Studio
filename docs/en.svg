@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="34" viewBox="0 0 126 34" role="img" aria-label="English">
+  <rect x=".5" y=".5" width="125" height="33" rx="8" fill="#183634" stroke="#51bb9d"/>
+  <g stroke="#83e9cd" stroke-width="1.4" fill="none" transform="translate(20 17)">
+    <circle r="8"/><ellipse rx="3.5" ry="8"/><path d="M-8 0h16"/>
+  </g>
+  <text x="68" y="22" text-anchor="middle" font-size="14" font-weight="600" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif" fill="#b3fbe6">English</text>
+  <path d="m108 13 4 4-4 4" fill="none" stroke="#83e9cd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

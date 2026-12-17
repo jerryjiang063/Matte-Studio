@@ -1,0 +1,58 @@
+QWidget{font:14px "Microsoft YaHei UI";color:#e6edf5;}
+QMainWindow,QDialog,QMessageBox{background:#0d1117;}
+QFrame#panel{background:#151b24;border:1px solid #26313e;border-radius:12px;}
+QFrame#line{background:#293442;max-height:1px;}
+QLabel#brand{font:700 20px "Segoe UI";color:#f0f6ff;}
+QLabel#logo{background:#75e4c3;color:#0a2a26;font:900 19px "Segoe UI";border-radius:9px;padding:4px 9px}
+QLabel#title{font:bold 15px "Microsoft YaHei UI";}
+QLabel#meta{color:#98aabd;font:13px "Microsoft YaHei UI";}
+QLabel#note{color:#8da1b8;font:12px "Microsoft YaHei UI";}
+QLabel#mint{color:#7ce8ca;font:bold 13px "Microsoft YaHei UI";}
+QLabel#error{color:#ff9999;}
+QPushButton,QComboBox,QLineEdit,QSpinBox{background:#202935;border:1px solid #334050;border-radius:6px;min-height:29px;padding:2px 9px;selection-background-color:#286056;}
+QComboBox{padding-right:18px;}
+QComboBox QAbstractItemView{background:#1c2733;border:1px solid #3d5262;selection-background-color:#325652;padding:4px}
+QPushButton:hover,QComboBox:hover{background:#2a3645;border-color:#4a6377;}
+QPushButton:pressed{background:#34495b;}
+QPushButton:checked{border-color:#5ac7ae;background:#153b37;color:#82f1d0;}
+QPushButton#main{background:#74e3c2;color:#0e302c;border:none;font-weight:bold;min-height:38px;}
+QPushButton#main:hover{background:#9ef6da}
+QPushButton#secondary{background:#1a3937;color:#7ce6ca;border:1px solid #376660;font-weight:bold;}
+QPushButton#danger{color:#ff9b95;}
+QPushButton#mode{text-align:left;padding:6px 11px;min-height:32px;font-weight:600;}
+QPushButton#minor{font-size:12px;min-height:24px;padding:1px 7px;}
+QPushButton:disabled,QPushButton#main:disabled,QPushButton#secondary:disabled,QSpinBox:disabled,QLineEdit:disabled,QComboBox:disabled{background:#1a2029;color:#596578;border-color:#262f3b;}
+QListWidget{font:12px "Microsoft YaHei UI";outline:none;border:0;background:transparent;}
+QListWidget::item{padding:6px 4px;border:1px solid #283444;border-radius:7px;margin:3px 0;color:#bac8d9;}
+QListWidget::item:selected{background:#183634;border:1px solid #468978;color:#dcfff6;}
+QListWidget::item:hover:!selected{background:#202d38;}
+QToolTip{background:#212c39;color:#e8eef8;padding:5px;border:1px solid #50677f;}
+QProgressBar{background:#2b3644;border:none;border-radius:3px;max-height:6px;}
+QProgressBar::chunk{background:#6ce1be;border-radius:3px;}
+QCheckBox{spacing:7px;}
+QScrollArea{background:transparent;border:none;}
+QScrollBar:vertical{background:transparent;width:7px;}
+QScrollBar::handle:vertical{background:#3b4758;min-height:18px;border-radius:3px;}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical{height:0;}
+QLineEdit#time{font:14px Consolas;background:#10151e;}
+
+
+QListWidget::indicator{width:16px;height:16px;}
+QListWidget::indicator:unchecked{border:1px solid #647789;border-radius:4px;background:#0f161f;}
+QListWidget::indicator:unchecked:hover{border:1px solid #72dfbe;}
+QListWidget::indicator:checked{border:1px solid #75e4c3;border-radius:4px;background:#75e4c3;image:url('@APP@/check.svg');}
+
+QPushButton#project{padding-left:12px;padding-right:23px;font-weight:600;}
+QPushButton#project::menu-indicator{subcontrol-origin:padding;subcontrol-position:right center;right:6px;}
+QMenu{background:#18232f;border:1px solid #384857;padding:6px;}
+QMenu::item{background:transparent;padding:7px 28px 7px 12px;border-radius:4px;}
+QMenu::item:selected{background:#24544d;color:#d7fff4;}
+QMenu::item:disabled{color:#708197;}
+QMenu::separator{background:#32404c;height:1px;margin:4px;}
+
+QListWidget#matches{font:12px "Microsoft YaHei UI";background:#111820;border-radius:9px;}
+QListWidget#matches::item{background:#19212b;border-radius:7px;margin:3px;padding:3px;}
+QListWidget#matches::item:selected{background:#1b433d;border:1px solid #65d8b7;}
+QSlider::groove:horizontal{height:5px;background:#354451;border-radius:2px}
+QSlider::sub-page:horizontal{background:#57c9af;border-radius:2px}
+QSlider::handle:horizontal{background:#a4ffe6;width:14px;margin:-5px 0;border-radius:7px;}
